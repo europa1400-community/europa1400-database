@@ -34,7 +34,7 @@ This branch uses packages from the published
 of `it-was-working-yesterday/europa1400-patches`: loader from the experimental `messagefilter-v0.1.1` release (reports 0.0.0, API v2 with the native executable launch bridge),
 Fadefix 0.1.0, Netfix 0.1.1 and Gfxfix 1.0.0. Download URLs are pinned to this release and include SHA-256 checksums
 from its `SHA256SUMS.txt`. Fadefix is offered for English GOG Gold 2.06, where it was tested.
-Messagefilter 0.1.0 is optional for German Gold 2.06 and uses packages pinned to
+Messagefilter 0.1.1 is optional for German Gold 2.06 and uses packages pinned to
 [`messagefilter-v0.1.1`](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/messagefilter-v0.1.1).
 Its bundled development loader supplies required symbols. Enable `messagefilter=1` in
 `[patches]` of `e1400patch/e1400patch.ini`. In-game validation is pending; multiplayer needs
