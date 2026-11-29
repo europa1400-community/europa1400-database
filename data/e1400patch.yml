@@ -1,13 +1,14 @@
 id: e1400patch
 name: europa1400-patches (patch loader and patch modules, needs europa1400-manager 1.2 or newer)
-# Packages pinned to the fork release v1.0.0; module versions follow release.json.
+# Packages pinned to fork releases; module versions follow release.json.
+# The messagefilter prerelease supplies the development loader required for its symbols.
 elements:
   - id: e1400patch
-    name: E1400 Patch Loader (API v2)
+    name: E1400 Patch Loader (API v2, development)
     type: e1400patch_loader
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.0.0/e1400patch.zip
-    sha256: d6ee0eae126f39b8d973f73530e35eb5c2f93bd33c4e0617ef658217c1e5f1af
-    version: 1.0.0
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/messagefilter-v0.1.0/e1400patch.zip
+    sha256: e94c7a0b988f0308e6b85efaf2524fac80fdbc54274294d82043db9695971fa7
+    version: 0.0.0
     category: tools
     author: europa1400-community
     homepage: https://github.com/it-was-working-yesterday/europa1400-patches/tree/feature/Upgrades
@@ -15,11 +16,11 @@ elements:
       en: >-
         Loads community patches into the game without replacing game files. Installed automatically with the patches
         that need it. Includes the API v2 runtime and native launch bridge for executable mods; start through
-        the upgraded manager's Play button. The loader itself does not change gameplay.
+        the upgraded manager's Play button. Development loader bundled with the experimental messagefilter release; includes its required build-table symbols. The loader itself does not change gameplay.
       de: >-
         Lädt Community-Patches ins Spiel, ohne Spieldateien zu ersetzen. Wird mit den Patches, die ihn brauchen,
         automatisch installiert. Enthält die API-v2-Laufzeit und die native Startbrücke für EXE-Mods; über
-        Spielen im aktualisierten Manager starten. Der Loader selbst verändert das Spielgeschehen nicht.
+        Spielen im aktualisierten Manager starten. Entwicklungsloader aus dem experimentellen Messagefilter-Release mit den benötigten Build-Tabellen-Symbolen. Der Loader selbst verändert das Spielgeschehen nicht.
   - id: netfix
     name: Netfix (multiplayer host)
     type: e1400patch_module
@@ -107,3 +108,29 @@ elements:
       de: >-
         Alter Name von Gfxfix, nur noch da, damit man ihn deinstallieren kann. Deinstalliere ihn und installiere dann
         Gfxfix.
+  - id: messagefilter
+    name: Extended message filters (experimental)
+    type: e1400patch_module
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/messagefilter-v0.1.0/messagefilter-0.1.0.zip
+    sha256: d2813af0b12527d61e84c001fd45f1fc4c378cfabd54d22538323b5356be4a1b
+    version: 0.1.0
+    requires:
+      - e1400patch
+    category: gameplay
+    author: europa1400-community
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/messagefilter-v0.1.0
+    description:
+      en: >-
+        Adds independent filters for master deaths, worker injuries and deaths in master-managed workplaces,
+        and worker notices in player-managed workplaces. Includes scrolling, mouse-wheel support and saved settings.
+        Experimental, for German Gold 2.06 only; in-game validation is pending. Disabled by default;
+        enable messagefilter in e1400patch.ini and launch through the manager's Play button.
+        Requires the development loader from the same release. Multiplayer requires the patch on every
+        receiving client; mixed patched/unpatched clients are unsupported.
+      de: >-
+        Ergänzt unabhängige Filter für Meistertode, Arbeiterverletzungen und -tode in meistergeführten Betrieben
+        sowie Arbeitermeldungen in spielergeführten Betrieben. Mit Scrollen, Mausrad und gespeicherten Einstellungen.
+        Experimentell, nur für die deutsche Gold-Version 2.06; Prüfung im Spiel steht noch aus.
+        Standardmäßig deaktiviert; messagefilter in e1400patch.ini aktivieren und über Spielen im Manager starten.
+        Benötigt den Entwicklungsloader aus demselben Release. Im Mehrspieler muss jeder empfangende Client
+        den Patch verwenden; gemischte Clients mit und ohne Patch werden nicht unterstützt.

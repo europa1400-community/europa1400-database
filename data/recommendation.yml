@@ -40,6 +40,11 @@ elements:
     name: Gold Edition 2.06 (German)
     metadata: {edition: gold, version: v2.06, language: de}
     patches:
+      - patch: messagefilter
+        level: optional
+        reason:
+          en: Experimental independent employee-notification filters; requires manual enabling and patched clients in multiplayer. In-game validation is pending.
+          de: Experimentelle unabhängige Mitarbeitermeldungsfilter; manuelle Aktivierung und gepatchte Clients im Mehrspieler erforderlich. Prüfung im Spiel steht noch aus.
       - patch: netfix
         level: recommended
         reason:

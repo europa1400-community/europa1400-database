@@ -26,3 +26,9 @@ elements:
       version: v2.06
       language: en
       distribution: gog
+  - id: e1400patch_messagefilter
+    patch: messagefilter
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de
