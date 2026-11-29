@@ -111,26 +111,26 @@ elements:
   - id: messagefilter
     name: Extended message filters (experimental)
     type: e1400patch_module
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/messagefilter-v0.1.1/messagefilter-0.1.1.zip
-    sha256: ecf20dbc8c9c156ead1bfbf2c68875f9fe5cbf583e1c1991ad970c27b1a41b2e
-    version: 0.1.1
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/messagefilter-v0.1.2/messagefilter-0.1.2.zip
+    sha256: 6c90059e39bba80a5a283df614d7d68121569aa7949cfde53c105738211eeea9
+    version: 0.1.2
     requires:
       - e1400patch
     category: gameplay
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/messagefilter-v0.1.1
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/messagefilter-v0.1.2
     description:
       en: >-
         Adds independent filters for master deaths, worker injuries and deaths in master-managed workplaces,
         and worker notices in player-managed workplaces. Includes scrolling, mouse-wheel support and saved settings.
         Experimental, for German Gold 2.06 only; in-game validation is pending. Disabled by default;
         enable messagefilter in e1400patch.ini and launch through the manager's Play button.
-        Requires the development loader from the same release. Multiplayer requires the patch on every
+        Requires the development loader from messagefilter-v0.1.1. Multiplayer requires the patch on every
         receiving client; mixed patched/unpatched clients are unsupported.
       de: >-
         Ergänzt unabhängige Filter für Meistertode, Arbeiterverletzungen und -tode in meistergeführten Betrieben
         sowie Arbeitermeldungen in spielergeführten Betrieben. Mit Scrollen, Mausrad und gespeicherten Einstellungen.
         Experimentell, nur für die deutsche Gold-Version 2.06; Prüfung im Spiel steht noch aus.
         Standardmäßig deaktiviert; messagefilter in e1400patch.ini aktivieren und über Spielen im Manager starten.
-        Benötigt den Entwicklungsloader aus demselben Release. Im Mehrspieler muss jeder empfangende Client
+        Benötigt den Entwicklungsloader aus messagefilter-v0.1.1. Im Mehrspieler muss jeder empfangende Client
         den Patch verwenden; gemischte Clients mit und ohne Patch werden nicht unterstützt.
