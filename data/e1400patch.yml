@@ -1,26 +1,30 @@
 id: e1400patch
 name: europa1400-patches (patch loader and patch modules, needs europa1400-manager 1.2 or newer)
-# version: keep in step with the europa1400-patches release (the URLs always point to the latest release).
+# Test channel: publish the feature/Upgrades build as release tag upgrades in the patches fork.
+# Loader/Gfxfix build version: 0.1.0-upgrades.1; Netfix keeps its manifest version 0.1.0.
+# Keep these versions in step with release.json; bump them when replacing test packages.
 elements:
   - id: e1400patch
-    name: E1400 Patch Loader
+    name: E1400 Patch Loader (Upgrades, API v2)
     type: e1400patch_loader
-    url: https://github.com/europa1400-community/europa1400-patches/releases/latest/download/e1400patch.zip
-    version: 0.1.0
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/upgrades/e1400patch.zip
+    version: 0.1.0-upgrades.1
     category: tools
     author: europa1400-community
-    homepage: https://github.com/europa1400-community/europa1400-patches
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/tree/feature/Upgrades
     description:
       en: >-
         Loads community patches into the game without replacing game files. Installed automatically with the patches
-        that need it.
+        that need it. Includes the API v2 runtime and native launch bridge for executable mods; start through
+        the upgraded manager's Play button. This is a test build, not a new gameplay patch.
       de: >-
         Lädt Community-Patches ins Spiel, ohne Spieldateien zu ersetzen. Wird mit den Patches, die ihn brauchen,
-        automatisch installiert.
+        automatisch installiert. Enthält die API-v2-Laufzeit und die native Startbrücke für EXE-Mods; über
+        Spielen im aktualisierten Manager starten. Dies ist ein Testbuild, kein neuer Gameplay-Patch.
   - id: netfix
     name: Netfix (multiplayer host)
     type: e1400patch_module
-    url: https://github.com/europa1400-community/europa1400-patches/releases/latest/download/netfix.zip
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/upgrades/netfix.zip
     version: 0.1.0
     requires:
       - e1400patch
@@ -28,7 +32,7 @@ elements:
       - networkfix
     category: multiplayer
     author: europa1400-community
-    homepage: https://github.com/europa1400-community/europa1400-patches/blob/main/patches/netfix/README.md
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/blob/feature/Upgrades/patches/netfix/README.md
     description:
       en: >-
         For the player who hosts a multiplayer game (the others need nothing). Over VPNs and the Internet game
@@ -41,8 +45,8 @@ elements:
   - id: gfxfix
     name: Gfxfix (monitor choice and texture fix)
     type: archive
-    url: https://github.com/europa1400-community/europa1400-patches/releases/latest/download/gfxfix.zip
-    version: 0.1.0
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/upgrades/gfxfix.zip
+    version: 0.1.0-upgrades.1
     file_name:
       - d3d8.dll
       - gfxfix.ini
@@ -50,7 +54,7 @@ elements:
       - dxwrapper
     category: graphics
     author: europa1400-community
-    homepage: https://github.com/europa1400-community/europa1400-patches/blob/main/package/MONITORFIX.txt
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/blob/feature/Upgrades/package/GFXFIX.txt
     description:
       en: >-
         For PCs with several monitors: the game remembers its graphics choice by graphics card only and therefore
@@ -64,7 +68,7 @@ elements:
   - id: monitorfix
     name: Monitorfix (old, replaced by Gfxfix)
     type: archive
-    url: https://github.com/europa1400-community/europa1400-patches/releases/latest/download/gfxfix.zip
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/upgrades/gfxfix.zip
     file_name:
       - d3d8.dll
       - monitorfix.ini
@@ -73,7 +77,7 @@ elements:
       - dxwrapper
     category: graphics
     author: europa1400-community
-    homepage: https://github.com/europa1400-community/europa1400-patches
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/tree/feature/Upgrades
     description:
       en: >-
         Old name of Gfxfix, kept only so that it can be uninstalled. Uninstall it, then install Gfxfix.

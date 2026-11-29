@@ -27,6 +27,33 @@ The manager downloads the tables from the `master` branch, so a merged change re
 Older managers fail on patch types they do not know: new patch types go into a table of their own (like
 `e1400patch.yml`), not into `patch.yml`.
 
+## Upgrades test channel
+
+This branch uses packages from `it-was-working-yesterday/europa1400-patches`, release tag `upgrades`, built from
+that repository's `feature/Upgrades` branch. It retains Netfix and Gfxfix and upgrades the loader to API v2 with the
+native executable launch bridge. The SDK memory-edit example is source material, not an installable gameplay mod.
+
+**Packages are not published yet.** Catalogue loading works, but installation will fail until that release contains
+`e1400patch.zip`, `netfix.zip` and `gfxfix.zip`. Build with `E1400PATCH_BUILD_VERSION=0.1.0-upgrades.1`, package with
+`uv run tools/package.py`, and verify versions against `release.json` (Netfix retains its own manifest version).
+Publish the archives with `release.json` and `SHA256SUMS.txt`; update the catalogue versions for subsequent builds.
+
+To use this catalogue with the upgraded Windows manager, close the manager and launch it from PowerShell:
+
+```powershell
+$env:E1400_MANAGER_DATABASE_URL = 'https://raw.githubusercontent.com/it-was-working-yesterday/europa1400-database'
+& 'C:\Users\Public\Desktop\europa1400-manager-gui-windows.exe'
+```
+
+Use the actual executable filename if different. On the **Manager** page, set **Database branch** to
+`feature/Upgrades` and click **Reload**. The source should show online. The branch setting is saved; the URL
+environment variable applies to this PowerShell session and must be set again on future launches.
+Alternatively clone this repository, check out `feature/Upgrades`, and set `E1400_MANAGER_DATABASE_DIR` to its
+absolute `data` folder before launching (this overrides online loading).
+
+Install into a copy of the game for testing. Launch with the upgraded manager's **Play** button: ordinary game
+shortcuts bypass executable mods. Real-game and MSVC validation of the upgraded loader remain outstanding.
+
 ## Contributing
 
 1. Edit the YAML in `data/` (ids are lowercase, unique within a table).
