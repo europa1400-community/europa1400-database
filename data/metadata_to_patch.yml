@@ -19,3 +19,10 @@ elements:
     patch: netfix
     metadata:
       edition: gold
+  - id: e1400patch_fadefix
+    patch: fadefix
+    metadata:
+      edition: gold
+      version: v2.06
+      language: en
+      distribution: gog

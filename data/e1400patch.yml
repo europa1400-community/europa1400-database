@@ -42,6 +42,26 @@ elements:
         Für den Spieler, der ein Mehrspielerspiel hostet (die anderen brauchen nichts). Über VPNs und das Internet
         kommen Spielnachrichten oft in Stücken an, womit der Server des Spiels nicht umgehen kann; Netfix lässt ihn auf
         vollständige Nachrichten warten und schneller antworten.
+  - id: fadefix
+    name: Fadefix (fade pool leak fix)
+    type: e1400patch_module
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/upgrades/fadefix.zip
+    version: 0.1.0
+    requires:
+      - e1400patch
+    category: compatibility
+    author: europa1400-community
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/blob/feature/Upgrades/patches/fadefix/README.md
+    description:
+      en: >-
+        Releases completed building-load screen fades so they do not fill the game's fade pool and cause later
+        crashes. Tested with the English GOG Gold 2.06 version. Requires loader API 2 and the
+        game launch bridge; start through the manager's Play action. Restart the game after changing this patch.
+      de: >-
+        Gibt abgeschlossene Bildschirmüberblendungen beim Laden von Gebäuden frei, damit sie den Fade-Pool des
+        Spiels nicht füllen und später Abstürze verursachen. Getestet mit der englischen GOG-Gold-Version
+        2.06. Benötigt Loader-API 2 und die Spielstart-Bridge; über die Spielen-Aktion des
+        Managers starten. Nach Änderungen an diesem Patch das Spiel neu starten.
   - id: gfxfix
     name: Gfxfix (monitor choice and texture fix)
     type: archive

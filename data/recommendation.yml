@@ -45,3 +45,12 @@ elements:
         reason:
           en: Stable multiplayer over VPN and Internet when you host; changes nothing in single player.
           de: Stabiler Mehrspieler über VPN und Internet, wenn du hostest; ändert nichts im Einzelspieler.
+  - id: gold_en_206_gog
+    name: Gold Edition 2.06 (English, GOG)
+    metadata: {edition: gold, version: v2.06, language: en, distribution: gog}
+    patches:
+      - patch: fadefix
+        level: optional
+        reason:
+          en: Prevents fade pool exhaustion after repeated building loads; tested with English GOG Gold 2.06.
+          de: Verhindert einen vollen Fade-Pool nach wiederholtem Laden von Gebäuden; mit der englischen GOG-Gold-Version 2.06 getestet.
