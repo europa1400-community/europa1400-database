@@ -6,8 +6,8 @@ elements:
   - id: e1400patch
     name: E1400 Patch Loader (API v2, development)
     type: e1400patch_loader
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/messagefilter-v0.1.0/e1400patch.zip
-    sha256: e94c7a0b988f0308e6b85efaf2524fac80fdbc54274294d82043db9695971fa7
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/messagefilter-v0.1.1/e1400patch.zip
+    sha256: 8a8a5c36985e377f499e1efbbc65eef66769175eb4ff1dc67a88b48543f3397a
     version: 0.0.0
     category: tools
     author: europa1400-community
@@ -111,14 +111,14 @@ elements:
   - id: messagefilter
     name: Extended message filters (experimental)
     type: e1400patch_module
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/messagefilter-v0.1.0/messagefilter-0.1.0.zip
-    sha256: d2813af0b12527d61e84c001fd45f1fc4c378cfabd54d22538323b5356be4a1b
-    version: 0.1.0
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/messagefilter-v0.1.1/messagefilter-0.1.1.zip
+    sha256: ecf20dbc8c9c156ead1bfbf2c68875f9fe5cbf583e1c1991ad970c27b1a41b2e
+    version: 0.1.1
     requires:
       - e1400patch
     category: gameplay
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/messagefilter-v0.1.0
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/messagefilter-v0.1.1
     description:
       en: >-
         Adds independent filters for master deaths, worker injuries and deaths in master-managed workplaces,
