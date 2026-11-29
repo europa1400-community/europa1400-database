@@ -29,14 +29,12 @@ Older managers fail on patch types they do not know: new patch types go into a t
 
 ## Upgrades test channel
 
-This branch uses packages from `it-was-working-yesterday/europa1400-patches`, release tag `upgrades`, built from
-that repository's `feature/Upgrades` branch. It retains Netfix and Gfxfix and upgrades the loader to API v2 with the
-native executable launch bridge. The SDK memory-edit example is source material, not an installable gameplay mod.
-
-**Packages are not published yet.** Catalogue loading works, but installation will fail until that release contains
-`e1400patch.zip`, `netfix.zip` and `gfxfix.zip`. Build with `E1400PATCH_BUILD_VERSION=0.1.0-upgrades.1`, package with
-`uv run tools/package.py`, and verify versions against `release.json` (Netfix retains its own manifest version).
-Publish the archives with `release.json` and `SHA256SUMS.txt`; update the catalogue versions for subsequent builds.
+This branch uses packages from the published
+[`v1.0.0` release](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.0.0)
+of `it-was-working-yesterday/europa1400-patches`: loader 1.0.0 (API v2 with the native executable launch bridge),
+Fadefix 0.1.0, Netfix 0.1.1 and Gfxfix 1.0.0. Download URLs are pinned to this release and include SHA-256 checksums
+from its `SHA256SUMS.txt`. Fadefix is offered for English GOG Gold 2.06, where it was tested.
+The SDK memory-edit example is source material, not an installable gameplay mod.
 
 To use this catalogue with the upgraded Windows manager, close the manager and launch it from PowerShell:
 
