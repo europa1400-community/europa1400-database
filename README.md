@@ -27,6 +27,19 @@ The manager downloads the tables from the `master` branch, so a merged change re
 Older managers fail on patch types they do not know: new patch types go into a table of their own (like
 `e1400patch.yml`), not into `patch.yml`.
 
+## API v2 patch loader
+
+The patch catalogue uses loader 1.0.0 (API v2 with the native executable launch bridge), Netfix 0.1.1 and
+Gfxfix 1.0.0 from the published
+[`v1.0.0` release](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.0.0)
+of `it-was-working-yesterday/europa1400-patches`. Download URLs are pinned to this release and include
+SHA-256 checksums from its `SHA256SUMS.txt`.
+
+Executable mods require the upgraded manager's **Play** button; ordinary game shortcuts bypass them.
+The loader itself does not change gameplay. The SDK memory-edit example is source material, not an
+installable gameplay mod. Real-game and MSVC validation of the upgraded loader remain outstanding;
+install into a copy of the game for testing.
+
 ## Contributing
 
 1. Edit the YAML in `data/` (ids are lowercase, unique within a table).
