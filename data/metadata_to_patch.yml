@@ -32,3 +32,9 @@ elements:
       edition: gold
       version: v2.06
       language: de
+  - id: e1400patch_shadowfix
+    patch: shadowfix
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de

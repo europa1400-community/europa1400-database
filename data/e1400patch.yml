@@ -1,13 +1,13 @@
 id: e1400patch
 name: europa1400-patches (patch loader and patch modules, needs europa1400-manager 1.2 or newer)
 # Packages pinned to fork releases; module versions follow release.json.
-# The messagefilter prerelease supplies the development loader required for its symbols.
+# The shadowfix prerelease supplies the development loader with the required build-table symbols.
 elements:
   - id: e1400patch
     name: E1400 Patch Loader (API v2, development)
     type: e1400patch_loader
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/messagefilter-v0.1.1/e1400patch.zip
-    sha256: 8a8a5c36985e377f499e1efbbc65eef66769175eb4ff1dc67a88b48543f3397a
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/shadowfix-v0.1.0/e1400patch.zip
+    sha256: c30eea673c62c8f17ea467e16744138d8947a2c79178d042270168aae1a439df
     version: 0.0.0
     category: tools
     author: europa1400-community
@@ -16,11 +16,11 @@ elements:
       en: >-
         Loads community patches into the game without replacing game files. Installed automatically with the patches
         that need it. Includes the API v2 runtime and native launch bridge for executable mods; start through
-        the upgraded manager's Play button. Development loader bundled with the experimental messagefilter release; includes its required build-table symbols. The loader itself does not change gameplay.
+        the upgraded manager's Play button. Development loader bundled with the experimental shadowfix release; includes the required build-table symbols. The loader itself does not change gameplay.
       de: >-
         Lädt Community-Patches ins Spiel, ohne Spieldateien zu ersetzen. Wird mit den Patches, die ihn brauchen,
         automatisch installiert. Enthält die API-v2-Laufzeit und die native Startbrücke für EXE-Mods; über
-        Spielen im aktualisierten Manager starten. Entwicklungsloader aus dem experimentellen Messagefilter-Release mit den benötigten Build-Tabellen-Symbolen. Der Loader selbst verändert das Spielgeschehen nicht.
+        Spielen im aktualisierten Manager starten. Entwicklungsloader aus dem experimentellen Shadowfix-Release mit den benötigten Build-Tabellen-Symbolen. Der Loader selbst verändert das Spielgeschehen nicht.
   - id: netfix
     name: Netfix (multiplayer host)
     type: e1400patch_module
@@ -125,12 +125,37 @@ elements:
         and worker notices in player-managed workplaces. Includes scrolling, mouse-wheel support and saved settings.
         Experimental, for German Gold 2.06 only; in-game validation is pending. Disabled by default;
         enable messagefilter in e1400patch.ini and launch through the manager's Play button.
-        Requires the development loader from messagefilter-v0.1.1. Multiplayer requires the patch on every
+        Requires the development loader from shadowfix-v0.1.0. Multiplayer requires the patch on every
         receiving client; mixed patched/unpatched clients are unsupported.
       de: >-
         Ergänzt unabhängige Filter für Meistertode, Arbeiterverletzungen und -tode in meistergeführten Betrieben
         sowie Arbeitermeldungen in spielergeführten Betrieben. Mit Scrollen, Mausrad und gespeicherten Einstellungen.
         Experimentell, nur für die deutsche Gold-Version 2.06; Prüfung im Spiel steht noch aus.
         Standardmäßig deaktiviert; messagefilter in e1400patch.ini aktivieren und über Spielen im Manager starten.
-        Benötigt den Entwicklungsloader aus messagefilter-v0.1.1. Im Mehrspieler muss jeder empfangende Client
+        Benötigt den Entwicklungsloader aus shadowfix-v0.1.0. Im Mehrspieler muss jeder empfangende Client
         den Patch verwenden; gemischte Clients mit und ohne Patch werden nicht unterstützt.
+  - id: shadowfix
+    name: Room shadow grid fix (experimental)
+    type: e1400patch_module
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/shadowfix-v0.1.0/shadowfix-0.1.0.zip
+    sha256: d547bc5d0a77e83d6bd797bf3b172e1d035b87e2dd1b07dd3af62472ec24d119
+    version: 0.1.0
+    requires:
+      - e1400patch
+    category: graphics
+    author: europa1400-community
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/shadowfix-v0.1.0
+    description:
+      en: >-
+        Increases room shadow grids from 32 to 128 points per side to reduce large shadow gaps near pillars,
+        stairs and raised floor tiles. Experimental, for German Gold 2.06 only; in-game visual and performance
+        verification is pending. May affect performance. Enabled by default; disable with shadowfix=0 under
+        [patches] in e1400patch/e1400patch.ini. Requires the development loader from shadowfix-v0.1.0;
+        launch through the manager's Play button and restart the game after changes.
+      de: >-
+        Vergrößert die Schattenraster in Räumen von 32 auf 128 Punkte pro Seite, um große Schattenlücken neben
+        Säulen, Treppen und erhöhten Bodenplatten zu verringern. Experimentell, nur für die deutsche Gold-Version
+        2.06; Sichtprüfung und Leistungstest im Spiel stehen noch aus. Kann die Leistung beeinträchtigen.
+        Standardmäßig aktiviert; mit shadowfix=0 unter [patches] in e1400patch/e1400patch.ini deaktivieren.
+        Benötigt den Entwicklungsloader aus shadowfix-v0.1.0; über Spielen im Manager starten und das Spiel
+        nach Änderungen neu starten.

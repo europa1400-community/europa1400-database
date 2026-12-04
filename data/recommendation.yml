@@ -40,6 +40,11 @@ elements:
     name: Gold Edition 2.06 (German)
     metadata: {edition: gold, version: v2.06, language: de}
     patches:
+      - patch: shadowfix
+        level: optional
+        reason:
+          en: Experimental finer room shadow grids reduce large shadow gaps; in-game visual and performance verification is pending.
+          de: Experimentelle feinere Schattenraster verringern große Schattenlücken; Sichtprüfung und Leistungstest im Spiel stehen noch aus.
       - patch: messagefilter
         level: optional
         reason:

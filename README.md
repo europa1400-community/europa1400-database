@@ -31,12 +31,12 @@ Older managers fail on patch types they do not know: new patch types go into a t
 
 This branch uses packages from the published
 [`v1.0.0` release](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.0.0)
-of `it-was-working-yesterday/europa1400-patches`: loader from the experimental `messagefilter-v0.1.1` release (reports 0.0.0, API v2 with the native executable launch bridge),
+of `it-was-working-yesterday/europa1400-patches`: loader from the experimental `shadowfix-v0.1.0` release (reports 0.0.0, API v2 with the native executable launch bridge),
 Fadefix 0.1.0, Netfix 0.1.1 and Gfxfix 1.0.0. Download URLs are pinned to this release and include SHA-256 checksums
 from its `SHA256SUMS.txt`. Fadefix is offered for English GOG Gold 2.06, where it was tested.
 Messagefilter 0.1.2 is optional for German Gold 2.06 and uses packages pinned to
 [`messagefilter-v0.1.2`](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/messagefilter-v0.1.2).
-The development loader from `messagefilter-v0.1.1` supplies required symbols; 0.1.2 updates only the module. Enable `messagefilter=1` in
+The development loader from `shadowfix-v0.1.0` supplies required symbols; 0.1.2 updates only the module. Enable `messagefilter=1` in
 `[patches]` of `e1400patch/e1400patch.ini`. In-game validation is pending; multiplayer needs
 the patch on every receiving client.
 The SDK memory-edit example is source material, not an installable gameplay mod.
@@ -64,3 +64,5 @@ shortcuts bypass executable mods. Real-game and MSVC validation of the upgraded 
 3. Open a pull request with a [Conventional Commits](https://www.conventionalcommits.org/) title (`feat: add ...`).
 
 The website is built and published by GitHub Actions on every push to `master`.
+
+Shadowfix 0.1.0 is optional for German Gold 2.06, pinned to the `shadowfix-v0.1.0` release with its matching development loader. It refines room shadow grids to reduce large gaps near raised geometry. Enabled by default; visual and performance verification in game remains pending.
