@@ -43,8 +43,8 @@ elements:
       - patch: shadowfix
         level: optional
         reason:
-          en: Experimental finer room shadow grids; opt in per run with e1400patch/better-shadows.cmd. Broader visual and performance verification is pending.
-          de: Experimentelle feinere Schattenraster; pro Spielstart mit e1400patch/better-shadows.cmd aktivieren. Umfassende Sichtprüfungen und Leistungstests stehen noch aus.
+          en: Experimental finer room shadow grids; install and launch with the manager's Play button. Broader visual and performance verification is pending.
+          de: Experimentelle feinere Schattenraster; installieren und über Spielen im Manager starten. Umfassende Sichtprüfungen und Leistungstests stehen noch aus.
       - patch: messagefilter
         level: optional
         reason:
