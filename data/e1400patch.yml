@@ -6,8 +6,8 @@ elements:
   - id: e1400patch
     name: E1400 Patch Loader (API v2, development)
     type: e1400patch_loader
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/shadowfix-v0.1.0/e1400patch.zip
-    sha256: c30eea673c62c8f17ea467e16744138d8947a2c79178d042270168aae1a439df
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/shadowfix-v0.1.1/e1400patch.zip
+    sha256: a0e3f6b74a57243f93306505f91fb903011682678d4a2f71d01fa52542aed321
     version: 0.0.0
     category: tools
     author: europa1400-community
@@ -125,37 +125,39 @@ elements:
         and worker notices in player-managed workplaces. Includes scrolling, mouse-wheel support and saved settings.
         Experimental, for German Gold 2.06 only; in-game validation is pending. Disabled by default;
         enable messagefilter in e1400patch.ini and launch through the manager's Play button.
-        Requires the development loader from shadowfix-v0.1.0. Multiplayer requires the patch on every
+        Requires the development loader from shadowfix-v0.1.1. Multiplayer requires the patch on every
         receiving client; mixed patched/unpatched clients are unsupported.
       de: >-
         Ergänzt unabhängige Filter für Meistertode, Arbeiterverletzungen und -tode in meistergeführten Betrieben
         sowie Arbeitermeldungen in spielergeführten Betrieben. Mit Scrollen, Mausrad und gespeicherten Einstellungen.
         Experimentell, nur für die deutsche Gold-Version 2.06; Prüfung im Spiel steht noch aus.
         Standardmäßig deaktiviert; messagefilter in e1400patch.ini aktivieren und über Spielen im Manager starten.
-        Benötigt den Entwicklungsloader aus shadowfix-v0.1.0. Im Mehrspieler muss jeder empfangende Client
+        Benötigt den Entwicklungsloader aus shadowfix-v0.1.1. Im Mehrspieler muss jeder empfangende Client
         den Patch verwenden; gemischte Clients mit und ohne Patch werden nicht unterstützt.
   - id: shadowfix
     name: Room shadow grid fix (experimental)
     type: e1400patch_module
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/shadowfix-v0.1.0/shadowfix-0.1.0.zip
-    sha256: d547bc5d0a77e83d6bd797bf3b172e1d035b87e2dd1b07dd3af62472ec24d119
-    version: 0.1.0
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/shadowfix-v0.1.1/shadowfix-0.1.1.zip
+    sha256: 4afb170ba535c4da6e5a6070a0b8b5d23f38985a664f8ceeb2b6c2b3fa956a38
+    version: 0.1.1
     requires:
       - e1400patch
     category: graphics
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/shadowfix-v0.1.0
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/shadowfix-v0.1.1
     description:
       en: >-
-        Increases room shadow grids from 32 to 128 points per side to reduce large shadow gaps near pillars,
-        stairs and raised floor tiles. Experimental, for German Gold 2.06 only; in-game visual and performance
-        verification is pending. May affect performance. Enabled by default; disable with shadowfix=0 under
-        [patches] in e1400patch/e1400patch.ini. Requires the development loader from shadowfix-v0.1.0;
-        launch through the manager's Play button and restart the game after changes.
+        Sets room shadow grids to 128 points per side after initialization to reduce large shadow gaps near
+        pillars, stairs and raised floor tiles. Experimental, for German Gold 2.06 only; a successful in-game
+        test was reported, but broader visual and performance verification is pending. May affect performance.
+        Inactive by default: launch e1400patch/better-shadows.cmd to enable it for that run only
+        (E1400_BETTER_SHADOWS=1). Ordinary launches preserve the original behavior. Requires the matching
+        development loader from shadowfix-v0.1.1, including its updated build table. Restart after changes.
       de: >-
-        Vergrößert die Schattenraster in Räumen von 32 auf 128 Punkte pro Seite, um große Schattenlücken neben
-        Säulen, Treppen und erhöhten Bodenplatten zu verringern. Experimentell, nur für die deutsche Gold-Version
-        2.06; Sichtprüfung und Leistungstest im Spiel stehen noch aus. Kann die Leistung beeinträchtigen.
-        Standardmäßig aktiviert; mit shadowfix=0 unter [patches] in e1400patch/e1400patch.ini deaktivieren.
-        Benötigt den Entwicklungsloader aus shadowfix-v0.1.0; über Spielen im Manager starten und das Spiel
-        nach Änderungen neu starten.
+        Setzt die Schattenraster in Räumen nach der Initialisierung auf 128 Punkte pro Seite, um große
+        Schattenlücken neben Säulen, Treppen und erhöhten Bodenplatten zu verringern. Experimentell, nur für
+        die deutsche Gold-Version 2.06; ein erfolgreicher Spieltest wurde gemeldet, umfassende Sichtprüfungen
+        und Leistungstests stehen noch aus. Kann die Leistung beeinträchtigen. Standardmäßig inaktiv:
+        e1400patch/better-shadows.cmd starten, um den Patch nur für diesen Spielstart zu aktivieren
+        (E1400_BETTER_SHADOWS=1). Normale Spielstarts behalten das ursprüngliche Verhalten bei. Benötigt den
+        passenden Entwicklungsloader aus shadowfix-v0.1.1 mit aktualisierter Build-Tabelle. Nach Änderungen neu starten.
