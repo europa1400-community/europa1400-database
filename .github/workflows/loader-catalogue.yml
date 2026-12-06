@@ -1,0 +1,32 @@
+name: Loader catalogue
+
+on:
+  push:
+    branches: [feature/Upgrades, master]
+    paths:
+      - data/e1400patch.yml
+      - scripts/check_loader_catalogue.py
+      - .github/workflows/loader-catalogue.yml
+  pull_request:
+    paths:
+      - data/e1400patch.yml
+      - scripts/check_loader_catalogue.py
+      - .github/workflows/loader-catalogue.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: it-was-working-yesterday/europa1400-patches
+          ref: 985cbfb7bbe29984cbcc0486a384a464b079c881
+          path: loader-checker
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+      - run: uv run --with pyyaml python scripts/check_loader_catalogue.py loader-checker/tools/package.py

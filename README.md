@@ -29,17 +29,14 @@ Older managers fail on patch types they do not know: new patch types go into a t
 
 ## Upgrades test channel
 
-This branch uses packages from the published
-[`v1.0.0` release](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.0.0)
-of `it-was-working-yesterday/europa1400-patches`: loader from the experimental `shadowfix-v0.1.2` release (reports 0.0.0, API v2 with the native executable launch bridge),
-Fadefix 0.1.0, Netfix 0.1.1 and Gfxfix 1.0.0. Download URLs are pinned to this release and include SHA-256 checksums
-from its `SHA256SUMS.txt`. Fadefix is offered for English GOG Gold 2.06, where it was tested.
-Messagefilter 0.1.2 is optional for German Gold 2.06 and uses packages pinned to
-[`messagefilter-v0.1.2`](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/messagefilter-v0.1.2).
-The development loader from `shadowfix-v0.1.2` supplies required symbols; 0.1.2 updates only the module. Enable `messagefilter=1` in
-`[patches]` of `e1400patch/e1400patch.ini`. In-game validation is pending; multiplayer needs
-the patch on every receiving client.
-The SDK memory-edit example is source material, not an installable gameplay mod.
+This branch uses the shared loader from the [v1.1.2 release](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.2).
+Alchemyfix 0.1.0 and Shadowfix 0.1.2 can be installed together for German Gold 2.06.
+If the manager offers a loader update, install it before launching either patch.
+Manager builds that support minimum dependency versions include the loader update when installing a module that requires it.
+
+Messagefilter 0.1.2 remains optional for German Gold 2.06. Enable it with
+`messagefilter=1` under `[patches]` in `e1400patch/e1400patch.ini`.
+Multiplayer requires the patch on every receiving client.
 
 To use this catalogue with the upgraded Windows manager, close the manager and launch it from PowerShell:
 
@@ -55,7 +52,7 @@ Alternatively clone this repository, check out `feature/Upgrades`, and set `E140
 absolute `data` folder before launching (this overrides online loading).
 
 Install into a copy of the game for testing. Launch with the upgraded manager's **Play** button: ordinary game
-shortcuts bypass executable mods. Real-game and MSVC validation of the upgraded loader remain outstanding.
+shortcuts bypass executable mods. The shared loader has passed the MSVC tests. In-game verification with both modules enabled is pending.
 
 ## Contributing
 
@@ -65,4 +62,4 @@ shortcuts bypass executable mods. Real-game and MSVC validation of the upgraded 
 
 The website is built and published by GitHub Actions on every push to `master`.
 
-Shadowfix 0.1.2 is optional for German Gold 2.06, pinned to the `shadowfix-v0.1.2` release with its matching development loader. It refines room shadow grids to reduce large gaps near raised geometry. Enabled when installed: launch with the manager's normal Play button. No environment variable or CMD script is required. Disable with `shadowfix=0` under `[patches]` in `e1400patch/e1400patch.ini`, or uninstall through the manager. A successful in-game test was reported; broader visual and performance verification remains pending.
+Shadowfix 0.1.2 is optional for German Gold 2.06, and uses the shared loader. It refines room shadow grids to reduce large gaps near raised geometry. Enabled when installed: launch with the manager's normal Play button. No environment variable or CMD script is required. Disable with `shadowfix=0` under `[patches]` in `e1400patch/e1400patch.ini`, or uninstall through the manager. A successful in-game test was reported; broader visual and performance verification remains pending.

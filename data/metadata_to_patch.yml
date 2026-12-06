@@ -38,3 +38,9 @@ elements:
       edition: gold
       version: v2.06
       language: de
+  - id: e1400patch_alchemyfix
+    patch: alchemyfix
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de

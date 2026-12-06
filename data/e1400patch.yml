@@ -1,26 +1,25 @@
 id: e1400patch
 name: europa1400-patches (patch loader and patch modules, needs europa1400-manager 1.2 or newer)
 # Packages pinned to fork releases; module versions follow release.json.
-# The shadowfix prerelease supplies the development loader with the required build-table symbols.
 elements:
   - id: e1400patch
-    name: E1400 Patch Loader (API v2, development)
+    name: E1400 Patch Loader (API v2)
     type: e1400patch_loader
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/shadowfix-v0.1.2/e1400patch.zip
-    sha256: 2b67dc6d0f3cc35d57cd56812284eb6014422c15efb2b4658c3c6dc9dcba939e
-    version: 0.0.0
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.1.2/e1400patch-1.1.2.zip
+    sha256: 92056f24648aaeb1ad1036f3f68fad25550d251d659796601956dfeb577be418
+    version: 1.1.2
     category: tools
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/tree/feature/Upgrades
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.2
     description:
       en: >-
         Loads community patches into the game without replacing game files. Installed automatically with the patches
         that need it. Includes the API v2 runtime and native launch bridge for executable mods; start through
-        the upgraded manager's Play button. Development loader bundled with the experimental shadowfix release; includes the required build-table symbols. The loader itself does not change gameplay.
+        the upgraded manager's Play button. Includes a shared build table for Alchemyfix and Shadowfix.
       de: >-
         Lädt Community-Patches ins Spiel, ohne Spieldateien zu ersetzen. Wird mit den Patches, die ihn brauchen,
         automatisch installiert. Enthält die API-v2-Laufzeit und die native Startbrücke für EXE-Mods; über
-        Spielen im aktualisierten Manager starten. Entwicklungsloader aus dem experimentellen Shadowfix-Release mit den benötigten Build-Tabellen-Symbolen. Der Loader selbst verändert das Spielgeschehen nicht.
+        Spielen im aktualisierten Manager starten. Enthält eine gemeinsame Build-Tabelle für Alchemyfix und Shadowfix.
   - id: netfix
     name: Netfix (multiplayer host)
     type: e1400patch_module
@@ -125,26 +124,28 @@ elements:
         and worker notices in player-managed workplaces. Includes scrolling, mouse-wheel support and saved settings.
         Experimental, for German Gold 2.06 only; in-game validation is pending. Disabled by default;
         enable messagefilter in e1400patch.ini and launch through the manager's Play button.
-        Requires the development loader from shadowfix-v0.1.2. Multiplayer requires the patch on every
+        Uses the shared loader. Multiplayer requires the patch on every
         receiving client; mixed patched/unpatched clients are unsupported.
       de: >-
         Ergänzt unabhängige Filter für Meistertode, Arbeiterverletzungen und -tode in meistergeführten Betrieben
         sowie Arbeitermeldungen in spielergeführten Betrieben. Mit Scrollen, Mausrad und gespeicherten Einstellungen.
         Experimentell, nur für die deutsche Gold-Version 2.06; Prüfung im Spiel steht noch aus.
         Standardmäßig deaktiviert; messagefilter in e1400patch.ini aktivieren und über Spielen im Manager starten.
-        Benötigt den Entwicklungsloader aus shadowfix-v0.1.2. Im Mehrspieler muss jeder empfangende Client
+        Nutzt den gemeinsamen Loader. Im Mehrspieler muss jeder empfangende Client
         den Patch verwenden; gemischte Clients mit und ohne Patch werden nicht unterstützt.
   - id: shadowfix
     name: Room shadow grid fix (experimental)
     type: e1400patch_module
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/shadowfix-v0.1.2/shadowfix-0.1.2.zip
-    sha256: 11dcafddcda55eb01440d4b288de549143c9944ecc9c1ca7cc2368c5b831a8b8
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.1.2/shadowfix-0.1.2.zip
+    sha256: da9cb952bbcedbd78e7cd126f347195df4fa2718742608942b2ee017ad323210
     version: 0.1.2
     requires:
       - e1400patch
+    min_dependency_versions:
+      e1400patch: 1.1.2
     category: graphics
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/shadowfix-v0.1.2
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.2
     description:
       en: >-
         Sets room shadow grids to 128 points per side after initialization to reduce large shadow gaps near
@@ -152,8 +153,7 @@ elements:
         test was reported, but broader visual and performance verification is pending. May affect performance.
         Enabled when installed: launch through the manager's normal Play button. No environment variable or
         CMD script is required. Disable with shadowfix=0 under [patches] in e1400patch/e1400patch.ini or
-        uninstall through the manager. Requires the development loader from shadowfix-v0.1.2 (the loader
-        from shadowfix-v0.1.1 is also compatible). Restart the game after changes.
+        uninstall through the manager. Uses the shared loader. Restart the game after changes.
       de: >-
         Setzt die Schattenraster in Räumen nach der Initialisierung auf 128 Punkte pro Seite, um große
         Schattenlücken neben Säulen, Treppen und erhöhten Bodenplatten zu verringern. Experimentell, nur für
@@ -161,5 +161,27 @@ elements:
         und Leistungstests stehen noch aus. Kann die Leistung beeinträchtigen. Nach der Installation aktiv:
         über die normale Spielen-Schaltfläche im Manager starten. Keine Umgebungsvariable oder CMD-Datei nötig.
         Mit shadowfix=0 unter [patches] in e1400patch/e1400patch.ini deaktivieren oder im Manager deinstallieren.
-        Benötigt den Entwicklungsloader aus shadowfix-v0.1.2 (der Loader aus shadowfix-v0.1.1 ist ebenfalls
-        kompatibel). Nach Änderungen das Spiel neu starten.
+        Nutzt den gemeinsamen Loader. Nach Änderungen das Spiel neu starten.
+  - id: alchemyfix
+    name: Alchemist formula research fix
+    type: e1400patch_module
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.1.2/alchemyfix-0.1.0.zip
+    sha256: 63e44800f65736285da2280482e9bf84400da12e4065fab1469049ce92f5cf72
+    version: 0.1.0
+    requires:
+      - e1400patch
+    min_dependency_versions:
+      e1400patch: 1.1.2
+    category: gameplay
+    author: europa1400-community
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.2
+    description:
+      en: >-
+        Lets alchemists improve known formulas at capacity and shows the knowledge-limit warning when
+        trying to invent another formula. Supports German Gold 2.06. Uses the shared loader. Enabled by default. Launch through the manager's Play button.
+      de: >-
+        Alchemisten können bekannte Formeln auch bei ausgeschöpfter Kapazität verbessern. Beim Versuch,
+        eine weitere Formel zu erfinden, erscheint die Warnung zur Wissensgrenze. Unterstützt die deutsche
+        Gold-Version 2.06. Nach der Installation des Moduls im Manager e1400patch-1.1.1.zip aus demselben
+        Release ins Spielverzeichnis entpacken und die Loader-Dateien ersetzen. Standardmäßig aktiv.
+        Über Spielen im Manager starten.
