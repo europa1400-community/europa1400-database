@@ -55,6 +55,62 @@ elements:
         reason:
           en: Stable multiplayer over VPN and Internet when you host; changes nothing in single player.
           de: Stabiler Mehrspieler über VPN und Internet, wenn du hostest; ändert nichts im Einzelspieler.
+      - patch: allocfix
+        level: optional
+        reason:
+          en: >-
+            Prevents autosave crashes caused by exhausting allocation tracking in long sessions.
+          de: >-
+            Verhindert Abstürze beim automatischen Speichern, wenn die Speicherverwaltung in langen Spielsitzungen ihr Limit erreicht.
+      - patch: gravefix
+        level: optional
+        reason:
+          en: >-
+            Restores grave tending by cemetery masters when the cemetery has a compost heap.
+          de: >-
+            Friedhofsmeister pflegen wieder Gräber, wenn der Friedhof einen Komposthaufen hat.
+      - patch: optionsfix
+        level: optional
+        reason:
+          en: >-
+            Restores sound levels on Cancel and preserves colour settings on save.
+          de: >-
+            Stellt beim Abbrechen die Lautstärke wieder her und speichert die Farbeinstellungen korrekt.
+      - patch: residencefix
+        level: optional
+        reason:
+          en: >-
+            Preserves owned residences during transfers and frees the previous dwelling when moving into a completed home.
+          de: >-
+            Erhält eigene Wohnhäuser bei Besitzübertragungen und gibt beim Einzug in ein fertiggestelltes Wohnhaus die bisherige Unterkunft frei.
+      - patch: routefix
+        level: optional
+        reason:
+          en: >-
+            Keeps the route editor open when an eight-stop route cannot accept another waypoint.
+          de: >-
+            Verhindert einen Absturz im Routeneditor, wenn einer Route mit acht Haltepunkten ein weiterer Wegpunkt hinzugefügt werden soll.
+      - patch: rulerfavour
+        level: optional
+        reason:
+          en: >-
+            Preserves existing relationships during papal and imperial succession.
+          de: >-
+            Erhält bestehende Beziehungen beim Wechsel von Papst oder Kaiser.
+      - patch: settlementdisplay
+        level: optional
+        reason:
+          en: >-
+            Shows the correct combat ransom and divorce settlement amounts.
+          de: >-
+            Zeigt das korrekte Lösegeld nach Kämpfen und die tatsächliche Abfindung bei Scheidungen an.
+      - patch: uitextfix
+        level: optional
+        reason:
+          en: >-
+            Corrects whom town warnings refer to, which ingredient is missing, and whose name appears on sabotage receipts.
+          de: >-
+            Korrigiert die betroffene Person in Stadtwarnungen, die Anzeige fehlender Zutaten und den Namen auf Sabotagequittungen.
   - id: gold_en_206_gog
     name: Gold Edition 2.06 (English, GOG)
     metadata: {edition: gold, version: v2.06, language: en, distribution: gog}

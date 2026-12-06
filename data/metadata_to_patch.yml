@@ -44,3 +44,51 @@ elements:
       edition: gold
       version: v2.06
       language: de
+  - id: e1400patch_allocfix
+    patch: allocfix
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de
+  - id: e1400patch_gravefix
+    patch: gravefix
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de
+  - id: e1400patch_optionsfix
+    patch: optionsfix
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de
+  - id: e1400patch_residencefix
+    patch: residencefix
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de
+  - id: e1400patch_routefix
+    patch: routefix
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de
+  - id: e1400patch_rulerfavour
+    patch: rulerfavour
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de
+  - id: e1400patch_settlementdisplay
+    patch: settlementdisplay
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de
+  - id: e1400patch_uitextfix
+    patch: uitextfix
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de
