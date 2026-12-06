@@ -5,12 +5,12 @@ elements:
   - id: e1400patch
     name: E1400 Patch Loader (API v2)
     type: e1400patch_loader
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.1.2/e1400patch-1.1.2.zip
-    sha256: 92056f24648aaeb1ad1036f3f68fad25550d251d659796601956dfeb577be418
-    version: 1.1.2
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.1.3/e1400patch-1.1.3.zip
+    sha256: 2b424c190e5432fbc3aa90e26697ecb87b938fdd258639268274c13afa558190
+    version: 1.1.3
     category: tools
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.2
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.3
     description:
       en: >-
         Loads community patches into the game without replacing game files. Installed automatically with the patches
@@ -66,9 +66,9 @@ elements:
   - id: gfxfix
     name: Gfxfix (monitor choice and texture fix)
     type: archive
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.0.0/gfxfix.zip
-    sha256: f210a7bd92073285a7fafcd05d8ccf113563f028f452aed76d183800800ef5eb
-    version: 1.0.0
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.1.3/gfxfix-1.1.3.zip
+    sha256: 34ba7547f2d41ab7ed1e95ea6a55c4771057a834189f4292691bde8af9c867f0
+    version: 1.1.3
     file_name:
       - d3d8.dll
       - gfxfix.ini
@@ -314,16 +314,16 @@ elements:
   - id: uitextfix
     name: Town, production and sabotage UI fixes
     type: e1400patch_module
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.1.2/uitextfix-0.1.0.zip
-    sha256: 4012010b4d76ad134f759a400145e6e1db607cc0d9b3f8ca222af6ab452bd5f9
-    version: 0.1.0
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.1.3/uitextfix-0.1.1.zip
+    sha256: 288f2a442b8fc6a3b2d1b4d2246b9adcc5b1c6e2a0309e81b1b9f2b0961512c6
+    version: 0.1.1
     requires:
       - e1400patch
     min_dependency_versions:
-      e1400patch: 1.1.2
+      e1400patch: 1.1.3
     category: gameplay
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.2
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.3
     description:
       en: >-
         Corrects whom town warnings refer to, which ingredient is missing, and whose name appears on sabotage receipts.

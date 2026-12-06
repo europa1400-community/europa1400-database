@@ -29,7 +29,7 @@ Older managers fail on patch types they do not know: new patch types go into a t
 
 ## Upgrades test channel
 
-This branch uses the shared loader from the [v1.1.2 release](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.2).
+This branch uses the shared loader from the [v1.1.3 release](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.3).
 Alchemyfix 0.1.0 and Shadowfix 0.1.2 can be installed together for German Gold 2.06.
 If the manager offers a loader update, install it before launching either patch.
 Manager builds that support minimum dependency versions include the loader update when installing a module that requires it.
