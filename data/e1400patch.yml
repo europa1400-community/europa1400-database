@@ -3,23 +3,24 @@ name: europa1400-patches (patch loader and patch modules, needs europa1400-manag
 # Packages pinned to fork releases; module versions follow release.json.
 elements:
   - id: e1400patch
-    name: E1400 Patch Loader (API v2)
+    name: E1400 Patch Loader (API v3)
     type: e1400patch_loader
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/equipfix-v0.1.0/e1400patch-1.1.3.1.zip
-    sha256: ce82ddb010081d11f4d86f630a3745298e6710bdf17ece4151cdb18b37fda2d0
-    version: 1.1.3.1
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.2.0-rc.1/e1400patch-1.2.0-rc.1.zip
+    sha256: 640ef45e3fba773718e8ee6de2720f9df2e910d0f5c9567477c23a8320015674
+    # The manager's dependency comparison requires a numeric version. The pinned archive is RC1.
+    version: 1.2.0
     category: tools
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/equipfix-v0.1.0
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.2.0-rc.1
     description:
       en: >-
         Loads community patches into the game without replacing game files. Installed automatically with the patches
-        that need it. Includes the API v2 runtime and native launch bridge for executable mods; start through
-        the upgraded manager's Play button. Includes a shared build table for Alchemyfix, Shadowfix and Equip Fix.
+        that need it. Supports patch-local symbols and includes the native launch bridge for executable mods.
+        Start through the upgraded manager's Play button.
       de: >-
         Lädt Community-Patches ins Spiel, ohne Spieldateien zu ersetzen. Wird mit den Patches, die ihn brauchen,
-        automatisch installiert. Enthält die API-v2-Laufzeit und die native Startbrücke für EXE-Mods; über
-        Spielen im aktualisierten Manager starten. Enthält eine gemeinsame Build-Tabelle für Alchemyfix, Shadowfix und Equip Fix.
+        automatisch installiert. Unterstützt patchespezifische Symbole und enthält die native Startbrücke für EXE-Mods.
+        Über Spielen im aktualisierten Manager starten.
   - id: netfix
     name: Netfix (multiplayer host)
     type: e1400patch_module
@@ -332,20 +333,20 @@ elements:
   - id: equipfix
     name: Equip Fix (equipment window cleanup)
     type: e1400patch_module
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/equipfix-v0.1.0/equipfix-0.1.0.zip
-    sha256: 6f8074f88965dbe635dcd279fb43b150dbe24470c729067e16fb75c3becc95eb
-    version: 0.1.0
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/equipfix-v0.1.2/equipfix-0.1.2.zip
+    sha256: c929c52de3bb21461d9819b767b399a21b3f42e067ee57aa2f963cdcf6f26dea
+    version: 0.1.2
     requires:
       - e1400patch
     min_dependency_versions:
-      e1400patch: 1.1.3.1
+      e1400patch: 1.2.0
     category: gameplay
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/equipfix-v0.1.0
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/equipfix-v0.1.2
     description:
       en: >-
-        Clears weapon controls and resets the row in the Equip window when a worker leaves.
+        Removes the weapon controls when a worker leaves the Equip window and moves the remaining workers up.
         Experimental, for German Gold 2.06. Install any offered loader update before launching through the manager's Play button.
       de: >-
-        Entfernt die Waffenbedienelemente und setzt die Zeile im Ausrüstungsfenster zurück, wenn ein Arbeiter geht.
+        Entfernt die Waffenbedienelemente im Ausrüstungsfenster, wenn ein Arbeiter geht, und rückt die übrigen Arbeiter nach oben.
         Experimentell, für die deutsche Gold-Version 2.06. Vor dem Start über Spielen im Manager das angebotene Loader-Update installieren.

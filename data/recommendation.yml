@@ -114,8 +114,8 @@ elements:
       - patch: equipfix
         level: optional
         reason:
-          en: Clears the equipment row when a worker leaves. Use the latest loader offered by this catalogue.
-          de: Räumt die Ausrüstungszeile auf, wenn ein Arbeiter geht. Den neuesten Loader aus diesem Katalog verwenden.
+          en: Removes a departing worker’s weapon controls and moves the remaining workers up.
+          de: Entfernt die Waffenbedienelemente ausgeschiedener Arbeiter und rückt die übrigen Arbeiter nach oben.
   - id: gold_en_206_gog
     name: Gold Edition 2.06 (English, GOG)
     metadata: {edition: gold, version: v2.06, language: en, distribution: gog}

@@ -29,9 +29,8 @@ Older managers fail on patch types they do not know: new patch types go into a t
 
 ## Upgrades test channel
 
-This branch uses the v1.1.3 loader binaries with an updated build table from the
-[Equip Fix 0.1.0 prerelease](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/equipfix-v0.1.0).
-Equip Fix is optional for German Gold 2.06 and shares the loader with Alchemyfix and Shadowfix.
+This branch uses the [API 3 loader 1.2.0-rc.1](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.2.0-rc.1).
+[Equip Fix 0.1.2](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/equipfix-v0.1.2) is optional for German Gold 2.06 and ships its own build symbols.
 If the manager offers a loader update, install it before launching the patch.
 Manager builds that support minimum dependency versions include the loader update when installing a module that requires it.
 

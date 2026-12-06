@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: it-was-working-yesterday/europa1400-patches
-          ref: 985cbfb7bbe29984cbcc0486a384a464b079c881
+          ref: b419dfd6342e543186591a7dccedf9595342a311
           path: loader-checker
           persist-credentials: false
       - uses: astral-sh/setup-uv@v6
