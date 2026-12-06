@@ -5,21 +5,21 @@ elements:
   - id: e1400patch
     name: E1400 Patch Loader (API v2)
     type: e1400patch_loader
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/v1.1.3/e1400patch-1.1.3.zip
-    sha256: 2b424c190e5432fbc3aa90e26697ecb87b938fdd258639268274c13afa558190
-    version: 1.1.3
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/equipfix-v0.1.0/e1400patch-1.1.3.1.zip
+    sha256: ce82ddb010081d11f4d86f630a3745298e6710bdf17ece4151cdb18b37fda2d0
+    version: 1.1.3.1
     category: tools
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.3
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/equipfix-v0.1.0
     description:
       en: >-
         Loads community patches into the game without replacing game files. Installed automatically with the patches
         that need it. Includes the API v2 runtime and native launch bridge for executable mods; start through
-        the upgraded manager's Play button. Includes a shared build table for Alchemyfix and Shadowfix.
+        the upgraded manager's Play button. Includes a shared build table for Alchemyfix, Shadowfix and Equip Fix.
       de: >-
         Lädt Community-Patches ins Spiel, ohne Spieldateien zu ersetzen. Wird mit den Patches, die ihn brauchen,
         automatisch installiert. Enthält die API-v2-Laufzeit und die native Startbrücke für EXE-Mods; über
-        Spielen im aktualisierten Manager starten. Enthält eine gemeinsame Build-Tabelle für Alchemyfix und Shadowfix.
+        Spielen im aktualisierten Manager starten. Enthält eine gemeinsame Build-Tabelle für Alchemyfix, Shadowfix und Equip Fix.
   - id: netfix
     name: Netfix (multiplayer host)
     type: e1400patch_module
@@ -329,3 +329,23 @@ elements:
         Corrects whom town warnings refer to, which ingredient is missing, and whose name appears on sabotage receipts.
       de: >-
         Korrigiert die betroffene Person in Stadtwarnungen, die Anzeige fehlender Zutaten und den Namen auf Sabotagequittungen.
+  - id: equipfix
+    name: Equip Fix (equipment window cleanup)
+    type: e1400patch_module
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/equipfix-v0.1.0/equipfix-0.1.0.zip
+    sha256: 6f8074f88965dbe635dcd279fb43b150dbe24470c729067e16fb75c3becc95eb
+    version: 0.1.0
+    requires:
+      - e1400patch
+    min_dependency_versions:
+      e1400patch: 1.1.3.1
+    category: gameplay
+    author: europa1400-community
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/equipfix-v0.1.0
+    description:
+      en: >-
+        Clears weapon controls and resets the row in the Equip window when a worker leaves.
+        Experimental, for German Gold 2.06. Install any offered loader update before launching through the manager's Play button.
+      de: >-
+        Entfernt die Waffenbedienelemente und setzt die Zeile im Ausrüstungsfenster zurück, wenn ein Arbeiter geht.
+        Experimentell, für die deutsche Gold-Version 2.06. Vor dem Start über Spielen im Manager das angebotene Loader-Update installieren.

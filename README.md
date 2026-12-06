@@ -29,9 +29,10 @@ Older managers fail on patch types they do not know: new patch types go into a t
 
 ## Upgrades test channel
 
-This branch uses the shared loader from the [v1.1.3 release](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/v1.1.3).
-Alchemyfix 0.1.0 and Shadowfix 0.1.2 can be installed together for German Gold 2.06.
-If the manager offers a loader update, install it before launching either patch.
+This branch uses the v1.1.3 loader binaries with an updated build table from the
+[Equip Fix 0.1.0 prerelease](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/equipfix-v0.1.0).
+Equip Fix is optional for German Gold 2.06 and shares the loader with Alchemyfix and Shadowfix.
+If the manager offers a loader update, install it before launching the patch.
 Manager builds that support minimum dependency versions include the loader update when installing a module that requires it.
 
 Messagefilter 0.1.2 remains optional for German Gold 2.06. Enable it with
